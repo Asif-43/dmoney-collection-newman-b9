@@ -16,3 +16,5 @@ This is a finech API, which can create user, update and delete user. Here I have
   ``` npm start ```
 
 
+
+<img width="922" height="888" alt="Screenshot 2025-11-26 014246" src="https://github.com/user-attachments/assets/e75e7ffc-790d-4816-9a2d-f8b7e4ea95ef" />
