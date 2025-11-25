@@ -18,3 +18,7 @@ This is a finech API, which can create user, update and delete user. Here I have
 
 
 <img width="922" height="888" alt="Screenshot 2025-11-26 014246" src="https://github.com/user-attachments/assets/e75e7ffc-790d-4816-9a2d-f8b7e4ea95ef" />
+
+
+
+<img width="797" height="653" alt="Screenshot 2025-11-26 014848" src="https://github.com/user-attachments/assets/d6e6a490-64a8-4a38-9e19-5137a12ee58a" />
